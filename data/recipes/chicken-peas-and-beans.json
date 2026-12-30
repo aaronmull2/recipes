@@ -1,0 +1,88 @@
+{
+  "name": "Chicken, Peas and Beans",
+  "serves": 2,
+  "prep": 15,
+  "cook": 15,
+  "proteinType": ["Chicken"],
+  "carbType": ["Beans"],
+  "photo": "chicken-peas-and-beans.jpg",
+  "source": "5030",
+  "ingredients": {
+    "Ingredients": [
+      "2 | Chicken breasts, 150g each",
+      "1 1/2 tbsp | Plain flour",
+      "1 tbsp | Olive oil",
+      "4 | Garlic cloves",
+      "100 g | Smoked bacon lardons",
+      "1 | Red chilli",
+      "1 | Shallot",
+      "100 ml | Dry white wine",
+      "100 g | Frozen peas",
+      "300 g | Bold Bean Co white beans, including stock",
+      "1 tbsp | Crème fraîche",
+      "1 bunch | Chives",
+      "1 | Lemon",
+      "Salt",
+      "Black pepper"
+    ]
+  },
+  "method": [
+    {
+      "step": "First up, get the lardons crisping. Add one tablespoon of olive oil to a large, cold frying pan with the bacon lardons and place over a medium heat. Cook for 4-5 minutes, stirring occasionally, until the bacon is crispy and has rendered out most of its fat. When the lardons are crispy, remove them from the pan with a slotted spoon, leaving all the fat behind.",
+      "uses": [
+        "1 tbsp | Olive oil",
+        "100 g | Smoked bacon lardons"
+      ]
+    },
+    {
+      "step": "While they’re going, get your mise en place done. Finely slice the garlic, dice the shallot and chilli, and slice the chives. I like to get all my ingredients ready and weighed out at this stage, as this recipe is super quick once we get going and all happens in one pan.",
+      "uses": [
+        "4 | Garlic cloves",
+        "1 | Shallot",
+        "1 | Red chilli",
+        "1 bunch | Chives"
+      ]
+    },
+    {
+      "step": "Pat the chicken breasts dry with kitchen paper and place them between two sheets of greaseproof paper or clingfilm. Using a rolling pin or small pan, flatten them to about 1cm thick. Season generously with salt and pepper and dust in the flour, shaking off any excess.",
+      "uses": [
+        "2 | Chicken breasts",
+        "Salt",
+        "Black pepper",
+        "1 1/2 tbsp | Plain flour"
+      ]
+    },
+    {
+      "step": "Put the pan back on the hob and turn the heat up to medium-high. Cnce hot, add the chicken breasts to the bacon fat. Cook for 2–3 minutes on each side until golden brown and cooked through. Remove from the pan, leaving the fat behind, and leave to rest while we make the beans.",
+      "uses": [
+        "2 | Chicken breasts"
+      ]
+    },
+    {
+      "step": "Reduce the heat to medium-low, add the shallot and cook for 2 minutes, then add the garlic and chilli and cook for another minute until softened. Deglaze the pan with the white wine, scraping up the sticky bits from the bottom. Simmer for a couple of minutes, then add the beans and peas.",
+      "uses": [
+        "100 ml | Dry white wine",
+        "300 g | Bold Bean Co white beans",
+        "100 g | Frozen peas"
+      ]
+    },
+    {
+      "step": "Bring to a simmer and reduce for a few minutes until glossy and thickened, then remove from the heat. Stir through the crème fraîche and half of the lardons. Season with black pepper and a squeeze of lemon juice. Taste before adding any salt, as the lardons and bean stock are already salty. Finish with the chives.",
+      "uses": [
+        "1 tbsp | Crème fraîche",
+        "1 | Lemon"
+      ]
+    },
+    {
+      "step": "Divide the beans between two plates, top with the chicken breast, scatter over the remaining lardons and serve with lemon wedges."
+    }
+  ],
+  "nutrition": {
+    "Calories": "607 kcal",
+    "Fat": "24g",
+    "Carbs": "37g",
+    "Protein": "50g",
+    "Fibre": "13g"
+  },
+  "notes": "If you're using canned beans, drain them first and add a little water with them until you have the desired consistency."
+}

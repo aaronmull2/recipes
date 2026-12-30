@@ -1,0 +1,80 @@
+{
+  "name": "Spicy Korean Pork Rice Bowl",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Pork"],
+  "carbType": ["Rice"],
+  "photo": "spicy-korean-pork-rice-bowl.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the pork": [
+      "500 g | Pork mince, 5% or pork shoulder steaks, thinly sliced (Extra 200cals pp)",
+      "1 tbsp | Vegetable oil",
+      "1 | Onion, finely sliced",
+      "2 | Garlic cloves, minced",
+      "2 tbsp | Gochujang",
+      "2 tbsp | Soy sauce",
+      "1 tbsp | Brown sugar",
+      "1 tbsp | Mirin, or sake",
+      "1 tsp | Sesame oil",
+      "Sesame seeds",
+      "3 tbsp | Water"
+    ],
+    "For the spring onion salad": [
+      "4 | Spring onions",
+      "1 tbsp | Rice Vinegar",
+      "1 tbsp | Gochugaru",
+      "Salt, to taste"
+    ],
+    "For the rice": [
+      "120 g | Sushi Rice",
+      "140 g | Water"
+    ]
+  },
+  "method": [
+    {
+      "step": "Stir the gochujang, soy sauce, brown sugar, mirin, sesame oil, water and garlic together in a bowl and set aside.",
+      "uses": [
+        "2 tbsp | Gochujang",
+        "2 tbsp | Soy sauce",
+        "1 tbsp | Brown sugar",
+        "1 tbsp | Mirin",
+        "1 tsp | Sesame oil",
+        "3 tbsp | Water",
+        "2 | Garlic cloves"
+      ]
+    },
+    {
+      "step": "Slice the white onion. Cut the whites of the spring onions into 1 inch pieces and julienne the greens finely. Curl the greens up in some iced water (optional) before dressing in a tbsp of rice vinegar and 1 tbsp of gochugaru.",
+      "uses": [
+        "1 | Onion",
+        "4 | Spring onions",
+        "1 tbsp | Gochugaru",
+        "1 tbsp | Rice Vinegar"
+      ]
+    },
+    {
+      "step": "If using, finely slice the pork shoulder steaks.",
+      "uses": [
+        "500 g | Pork mince"
+      ]
+    },
+    {
+      "step": "Heat a wide pan over medium-high heat, add the vegetable oil add the pork. Cook until the fat renders and the pork is deeply golden and slightly crisp. Add the onion and large spring onion pieces and cook for another minute until softened."
+    },
+    {
+      "step": "Pour in the sauce and toss to coat. Bring to a boil, then let it bubble and reduce until thick, glossy and clinging to the pork."
+    },
+    {
+      "step": "Spoon hot rice into bowls and top with the spicy pork and finish with the spring onion salad and sesame seeds,"
+    }
+  ],
+  "nutrition": {
+    "Calories": "663 kcal",
+    "Fat": "21g",
+    "Carbs": "60g",
+    "Protein": "57g",
+    "Fibre": "1g"
+  }
+}

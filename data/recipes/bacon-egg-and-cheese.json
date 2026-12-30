@@ -1,0 +1,56 @@
+{
+  "name": "Bacon, Egg and Cheese",
+  "serves": 1,
+  "prep": 5,
+  "cook": 10,
+  "proteinType": ["Pork", "Egg"],
+  "carbType": ["Bread"],
+  "photo": "bacon-egg-and-cheese.jpg",
+  "source": "5030",
+  "intro": "For me, breakfasts need to be quick and have very little cooking. All these breakfast recipes have over 30g of protein and require very low effort - perfect for the morning rush!",
+  "ingredients": {
+    "Ingredients": [
+      "1 | Brioche bun",
+      "2 | Whole eggs",
+      "1 slice | American cheese",
+      "2 rasher | Smoked back bacon",
+      "1/2 tsp | Avocado oil",
+      "1 tbsp | Ketchup"
+    ]
+  },
+  "method": [
+    {
+      "step": "Crack the eggs into a bowl with some salt and pepper and whisk together with a fork. Toast the bun; any bread works great here, including two slices of white bread.",
+      "uses": [
+        "1 | Brioche bun",
+        "2 | Whole eggs"
+      ]
+    },
+    {
+      "step": "Set a non-stick pan over medium heat, add the avocado oil, and add the bacon rashers. Press down using a weight if you have one and cook for 2 minutes, then flip and cook for another 2 minutes. Keep the heat moderate so the fat renders out and the bacon gets really crispy. Remove the bacon, leaving any oil behind, and set aside.",
+      "uses": [
+        "2 rasher | Smoked back bacon",
+        "1/2 tsp | Avocado oil"
+      ]
+    },
+    {
+      "step": "While the pan is still hot and over medium heat, pour in the eggs and swirl them around the pan constantly until most of the egg is set. Remove from the heat, place the American cheese slice in the centre of the eggs, and fold the four edges of the omelette into the centre to form a small parcel. If the eggs are too runny, return the pan to the heat for a minute or so.",
+      "uses": [
+        "1 slice | American cheese"
+      ]
+    },
+    {
+      "step": "On the bottom bun, add half the ketchup, then the bacon rashers. Top with the cheesy eggs and the remaining ketchup.",
+      "uses": [
+        "1 tbsp | Ketchup"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "480 kcal",
+    "Fat": "25g",
+    "Carbs": "31g",
+    "Protein": "33g",
+    "Fibre": "2g"
+  }
+}

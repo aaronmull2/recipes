@@ -1,0 +1,75 @@
+{
+  "name": "Sausage & Broccoli Pasta",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Pork"],
+  "carbType": ["Pasta"],
+  "photo": "sausage-and-broccoli-pasta.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the pasta": [
+      "300 g | Pork and fennel sausages (I used Salsiccia brand for best macros)",
+      "1 | Onion, finely sliced",
+      "250 g | Tenderstem broccoli, chopped",
+      "3 | Garlic cloves, sliced",
+      "1 tsp | Chilli flakes",
+      "1 tbsp | Butter",
+      "40 g | Parmesan, finely grated",
+      "Salt"
+    ],
+    "To finish": [
+      "180 g | Orecchiette",
+      "Black pepper",
+      "1/2 | Lemon, juice",
+      "Parmesan",
+      "Salt"
+    ]
+  },
+  "method": [
+    {
+      "step": "Bring a large pan of well-salted water to the boil and cook the pasta until al dente. Reserve a mug of the pasta water before draining.",
+      "uses": [
+        "180 g | Orecchiette",
+        "Salt"
+      ]
+    },
+    {
+      "step": "While the pasta cooks, chop the tenderstem broccoli and slice the garlic and onion. Remove the sausage casings and crumble the meat.",
+      "uses": [
+        "250 g | Tenderstem broccoli",
+        "3 | Garlic cloves",
+        "1 | Onion",
+        "300 g | Pork and fennel sausages"
+      ]
+    },
+    {
+      "step": "Add the sausage to a large frying pan over medium heat and cook until well browned and crispy, breaking it up as it cooks. Add the onion and garlic and cook for a few minutes until soft and fragrant. Stir in the broccoli and chilli flakes, then add a splash of pasta water to deglaze the pan and loosen everything.",
+      "uses": [
+        "1 tsp | Chilli flakes"
+      ]
+    },
+    {
+      "step": "Add the cooked pasta to the pan with the butter and a little more pasta water. Toss until glossy and coated. Finish with Parmesan, lemon juice, plenty of black pepper, and adjust seasoning if needed.",
+      "uses": [
+        "1 tbsp | Butter",
+        "40 g | Parmesan",
+        "1/2 | Lemon",
+        "Black pepper"
+      ]
+    },
+    {
+      "step": "The trick to making good pasta great is all in the final moments. Taste the ragu to the check seasoning and adjust with lemon juice, salt and black pepper. Before serving, check if the pasta sauce is the right texture, is it too loose or too dry? If it's a bit watery and loose just continue tossing or moving the pasta around the pan, over a low heat, until the sauce thickens. If it's too thick and not glossy enough, add a little more pasta water, a bit a time until you have the perfect consistency."
+    },
+    {
+      "step": "Divide the pasta between two warm bowls and finish with extra parmesan, black pepper and flaky salt."
+    }
+  ],
+  "nutrition": {
+    "Calories": "751 kcal",
+    "Fat": "27g",
+    "Carbs": "82g",
+    "Protein": "51g",
+    "Fibre": "8g"
+  }
+}

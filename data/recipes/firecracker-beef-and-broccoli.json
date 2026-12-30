@@ -1,0 +1,87 @@
+{
+  "name": "Firecracker Beef and Broccoli",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Beef"],
+  "carbType": ["Rice"],
+  "photo": "firecracker-beef-and-broccoli.jpg",
+  "source": "5030",
+  "ingredients": {
+    "Ingredients": [
+      "400 g | Lean beef mince",
+      "1 tbsp | Avocado oil",
+      "1 | Onion",
+      "2 | Red chillies",
+      "2 | Bird’s eye chillies, optional: if you want it spicy",
+      "3 | Spring onions",
+      "150 g | Tenderstem broccoli",
+      "150 g | Sushi rice, dry"
+    ],
+    "For the sauce": [
+      "2 | Garlic cloves",
+      "10 g | Fresh ginger",
+      "4 tbsp | Sriracha",
+      "1 tbsp | Honey",
+      "1 tbsp | Soy sauce",
+      "1 tbsp | Rice vinegar",
+      "1 tbsp | Fish Sauce",
+      "2 tbsp | Oyster Sauce"
+    ]
+  },
+  "method": [
+    {
+      "step": "If you’re cooking the rice fresh, rinse 150g of sushi rice under cold water until it runs clear and then drain well. Add the rice to a small saucepan with 180g of cold water and place over a medium heat. Once simmering, cover with a tight lid, reduce the heat to low and cook for 12 minutes. Turn off the heat and leave to steam for another 12 minutes. Fluff before serving.",
+      "uses": [
+        "150 g | Sushi rice"
+      ]
+    },
+    {
+      "step": "Meanwhile, peel and finely slice the onion. Peel the garlic and ginger and grate both into a bowl. Add the sriracha, honey, fish sauce, oyster sauce, soy sauce and rice vinegar, and stir to make your sauce.",
+      "uses": [
+        "1 | Onion",
+        "2 | Garlic cloves",
+        "10 g | Fresh ginger",
+        "4 tbsp | Sriracha",
+        "1 tbsp | Honey",
+        "1 tbsp | Soy sauce",
+        "1 tbsp | Rice vinegar",
+        "1 tbsp | Fish Sauce",
+        "2 tbsp | Oyster Sauce"
+      ]
+    },
+    {
+      "step": "Thinly slice the red chillies, and the bird's eye chillies if you're using them. Finely slice the spring onions and save the greens for garnish, and chop the tenderstem into small, bite-sized pieces.",
+      "uses": [
+        "2 | Red chillies",
+        "2 | Bird’s eye chillies",
+        "3 | Spring onions",
+        "150 g | Tenderstem broccoli"
+      ]
+    },
+    {
+      "step": "Set a large frying pan over a medium heat with the oil. Once hot add the beef mince in small patties and cook for 3–4 minutes until nicely browned, before breaking it up with a wooden spoon. Next, add the onion and spring onion whites and cook for a few minutes until softened.",
+      "uses": [
+        "1 tbsp | Avocado oil",
+        "400 g | Lean beef mince"
+      ]
+    },
+    {
+      "step": "Pour in the sauce and let it bubble for 2–3 minutes until thickened and sticky. Stir through the chopped tenderstem and sliced chillies and cook for 2–3 more minutes until the broccoli is just tender."
+    },
+    {
+      "step": "Divide the rice between bowls, top with the sticky beef and broccoli, then finish with the spring onion greens."
+    },
+    {
+      "step": "To freeze, allow the beef to cool to close to room temperature before popping it into a medium-sized freezer bag. Flatten it out, label it, and place it in the freezer, where it will keep for months."
+    }
+  ],
+  "nutrition": {
+    "Calories": "623 kcal",
+    "Fat": "18g",
+    "Carbs": "63g",
+    "Protein": "51g",
+    "Fibre": "4g"
+  },
+  "notes": "This goes hard with a fried egg on top."
+}

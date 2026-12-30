@@ -1,0 +1,82 @@
+{
+  "name": "Miso Butter Cod",
+  "serves": 2,
+  "prep": 15,
+  "cook": 15,
+  "proteinType": ["Fish"],
+  "carbType": ["Rice"],
+  "photo": "miso-butter-cod.jpg",
+  "source": "5030",
+  "intro": "Rich, indulgent, and proper melt in your mouth good.",
+  "ingredients": {
+    "For the cod": [
+      "500 g | Skinless cod loin",
+      "2 | Spring onions",
+      "2 tbsp | Butter",
+      "2 tbsp | White miso paste",
+      "1 tbsp | Mirin",
+      "Salt",
+      "Black pepper"
+    ],
+    "For the rice": [
+      "120 g | Sushi rice",
+      "140 ml | Water"
+    ],
+    "For the broccoli": [
+      "200 g | Tenderstem broccoli",
+      "1 tbsp | Chilli oil",
+      "1 tsp | Sesame seeds"
+    ]
+  },
+  "method": [
+    {
+      "step": "Generously salt the cod fillets and set aside while you prep everything else.",
+      "uses": [
+        "500 g | Skinless cod loin",
+        "Salt"
+      ]
+    },
+    {
+      "step": "Rinse the sushi rice under cold water until the water runs clear, then drain. Tip it into a small saucepan with the measured water. Bring to the boil, then cover with a tight-fitting lid, turn the heat right down and cook for 12 minutes. Turn off the heat and leave to steam (lid on) for another 12 minutes.",
+      "uses": [
+        "120 g | Sushi rice",
+        "140 ml | Water"
+      ]
+    },
+    {
+      "step": "Heat the grill to high. Meanwhile, trim the broccoli and chuck it onto a tray. Drizzle with a little olive oil and season with salt. Grill or roast for 8-10 minutes until tender and slightly charred. Toss with the chilli oil and sesame seeds and set aside.",
+      "uses": [
+        "200 g | Tenderstem broccoli",
+        "1 tbsp | Chilli oil",
+        "1 tsp | Sesame seeds"
+      ]
+    },
+    {
+      "step": "In a bowl, mix together the butter, miso paste and mirin until smooth.",
+      "uses": [
+        "2 tbsp | Butter",
+        "2 tbsp | White miso paste",
+        "1 tbsp | Mirin"
+      ]
+    },
+    {
+      "step": "Pat the cod dry with kitchen paper and place onto a foil-lined tray. Spread the miso butter all over the top of the fillets and pop under the grill for 5–7 minutes until caramelised and cooked through."
+    },
+    {
+      "step": "Finely slice the spring onions.",
+      "uses": [
+        "2 | Spring onions"
+      ]
+    },
+    {
+      "step": "Time to plate up. Fluff up the rice and spoon into bowls. Lay a fillet of cod on top, broccoli on the side, and scatter over the spring onions. Pour over any miso butter left in the tray."
+    }
+  ],
+  "nutrition": {
+    "Calories": "692 kcal",
+    "Fat": "20g",
+    "Carbs": "75g",
+    "Protein": "56g",
+    "Fibre": "5g"
+  }
+}

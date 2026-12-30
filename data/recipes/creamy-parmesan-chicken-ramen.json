@@ -1,0 +1,83 @@
+{
+  "name": "Creamy Parmesan Chicken Ramen",
+  "serves": 1,
+  "prep": 15,
+  "cook": 15,
+  "proteinType": ["Chicken"],
+  "carbType": ["Noodles"],
+  "photo": "creamy-parmesan-chicken-ramen.jpg",
+  "source": "5030",
+  "intro": "We're using the same technique as you do in a carbonara to create a creamy, umami packed broth.",
+  "ingredients": {
+    "For the broth": [
+      "400 g | Chicken Bone Broth",
+      "1 tbsp | Soy sauce",
+      "1 tbsp | Mirin",
+      "1 tbsp | Sake",
+      "1 tbsp | Shiro dashi",
+      "1 | Egg yolk",
+      "20 g | Parmesan"
+    ],
+    "For the chicken": [
+      "150 g | Chicken mince",
+      "2 tsp | Avocado oil",
+      "1 tbsp | Soy sauce",
+      "Black pepper",
+      "Salt"
+    ],
+    "Everything else": [
+      "2 | Spring onions",
+      "100 g | Choy sum",
+      "400 g | Ramen Noodles"
+    ]
+  },
+  "method": [
+    {
+      "step": "Bring a pan of salted water to the boil. Grate the parmesan and finely slice the spring onions.",
+      "uses": [
+        "20 g | Parmesan",
+        "Salt",
+        "2 | Spring onions"
+      ]
+    },
+    {
+      "step": "Preheat a medium-sized frying pan. Once hot, add the avocado oil and chicken mince. Press the mince down into the pan and cook undisturbed for 2-3 minutes, until starting to brown. Break it up using a spatula, then add the soy sauce, salt, and black pepper. Set aside.",
+      "uses": [
+        "150 g | Chicken mince",
+        "2 tsp | Avocado oil",
+        "1 tbsp | Soy sauce",
+        "Black pepper"
+      ]
+    },
+    {
+      "step": "In a separate pan, add the bone broth and 150g of water. Place over a low heat and, once simmering, reduce the heat to very low. Season with the sake, mirin, soy sauce, and shiro dashi. Set aside.",
+      "uses": [
+        "400 g | Chicken Bone Broth",
+        "1 tbsp | Soy sauce",
+        "1 tbsp | Mirin",
+        "1 tbsp | Sake",
+        "1 tbsp | Shiro dashi"
+      ]
+    },
+    {
+      "step": "Quickly blanch the greens in the boiling water for 1-2 minutes, then remove them. Cook the noodles in the same water until al dente.",
+      "uses": [
+        "100 g | Choy sum",
+        "400 g | Ramen Noodles"
+      ]
+    },
+    {
+      "step": "In the noodle serving bowl, add the egg yolk and parmesan and mix until combined. Pour over a small amount of hot broth and whisk until creamy, then add the remaining broth. Add the noodles, spoon over the chicken, add the greens, and finish with the sliced spring onions.",
+      "uses": [
+        "1 | Egg yolk"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "639 kcal",
+    "Fat": "25g",
+    "Carbs": "51g",
+    "Protein": "50.5g",
+    "Fibre": "7.4g"
+  }
+}

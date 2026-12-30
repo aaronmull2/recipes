@@ -1,0 +1,84 @@
+{
+  "name": "Spicy Tofu & Chicken Noodles",
+  "serves": 2,
+  "prep": 15,
+  "cook": 15,
+  "proteinType": ["Chicken", "Tofu"],
+  "carbType": ["Noodles"],
+  "photo": "spicy-tofu-and-chicken-noodles.jpg",
+  "source": "5030",
+  "intro": "Creamy and spicy udon noodles with umami packed chicken mince and fresh cucumber & herb salad.",
+  "ingredients": {
+    "For the chicken": [
+      "300 g | Chicken mince",
+      "2 | Garlic cloves, grated",
+      "1 | Ginger, grated",
+      "1 tbsp | Soy sauce",
+      "1 tbsp | Oyster sauce",
+      "2 tsp | Mirin"
+    ],
+    "For the sauce": [
+      "1 tbsp | Tahini",
+      "330 g | Silken tofu",
+      "1 tbsp | Soy sauce",
+      "1 tbsp | Miso",
+      "2 tsp | Rice vinegar",
+      "1 tbsp | Gochugaru",
+      "Salt, to taste"
+    ],
+    "To serve": [
+      "350 g | Frozen udon",
+      "1 | Cucumber",
+      "2 | Spring onions",
+      "Coriander"
+    ]
+  },
+  "method": [
+    {
+      "step": "To make the sauce, add the silken tofu, tahini, soy sauce, miso, Gochugaru and vinegar to a blender. Pulse until smooth but don’t overblend as it’ll go quite runny. Set aside.",
+      "uses": [
+        "330 g | Silken tofu",
+        "1 tbsp | Tahini",
+        "1 tbsp | Soy sauce",
+        "1 tbsp | Miso",
+        "2 tsp | Rice vinegar",
+        "1 tbsp | Gochugaru"
+      ]
+    },
+    {
+      "step": "Slice the cucumber into thin rounds, stack them up into little piles and cut into strips. Julienne the spring onions, pick the coriander and mix everything together. Set asie.",
+      "uses": [
+        "2 | Spring onions",
+        "Coriander",
+        "1 | Cucumber"
+      ]
+    },
+    {
+      "step": "Place a large frying over medium heat, once hot add the avocado oil followed by the chicken mince. Press into the pan and leave alone for 2-3 minutes to get some colour before breaking up with a spatula. Once coloured, deglaze with mirin and then add in the grated garlic and ginger, soy sauce and oyster sauce. Cook for further 2 minutes until the sauce is reduced and sticky.",
+      "uses": [
+        "300 g | Chicken mince",
+        "2 | Garlic cloves",
+        "1 | Ginger",
+        "1 tbsp | Soy sauce",
+        "2 tsp | Mirin",
+        "1 tbsp | Oyster sauce"
+      ]
+    },
+    {
+      "step": "Cook the noodles and plate up.",
+      "uses": [
+        "350 g | Frozen udon"
+      ]
+    },
+    {
+      "step": "Noodles on the bottom, pour over the sauce, chicken on one side, salad on the other. Finish with sesame seeds and give it a good mix."
+    }
+  ],
+  "nutrition": {
+    "Calories": "587 kcal",
+    "Fat": "17g",
+    "Carbs": "60g",
+    "Protein": "52g",
+    "Fibre": "2g"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "name": "Crispy Chicken Pancakes",
+  "serves": 2,
+  "prep": 20,
+  "cook": 90,
+  "proteinType": ["Chicken"],
+  "carbType": ["Wraps"],
+  "photo": "crispy-chicken-pancakes.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the chicken": [
+      "2 whole | Chicken legs, thigh + drumstick",
+      "1 tbsp | 5-spice",
+      "1 tsp | Honey",
+      "1 tsp | Oil",
+      "1 tbsp | Salt",
+      "1 tsp | MSG",
+      "1 tsp | Sichuan peppercorns, optional",
+      "1 tsp | Coriander seeds, optional",
+      "1 tsp | Fried garlic, optional"
+    ],
+    "To serve": [
+      "1 whole | Cucumber",
+      "2 | Spring onions",
+      "100 g | Hoisin sauce",
+      "25 | Sriracha",
+      "10 | Chinese pancakes"
+    ]
+  },
+  "method": [
+    {
+      "step": "Mix all the spices together with the honey and oil.",
+      "uses": [
+        "1 tbsp | 5-spice",
+        "1 tsp | Honey",
+        "1 tsp | Oil",
+        "1 tbsp | Salt",
+        "1 tsp | MSG",
+        "1 tsp | Sichuan peppercorns",
+        "1 tsp | Coriander seeds",
+        "1 tsp | Fried garlic"
+      ]
+    },
+    {
+      "step": "If using whole spices, coarsely grind in a pestle and mortar."
+    },
+    {
+      "step": "Throw in your chicken legs and mix to evenly coat all over.",
+      "uses": [
+        "2 whole | Chicken legs"
+      ]
+    },
+    {
+      "step": "Pop them on an oven tray and roast for 1-1.5 hours at 150°C until tender."
+    },
+    {
+      "step": "Turn the oven up to max. Roast until crispy, about 10 minutes."
+    },
+    {
+      "step": "While they cook, mix the hoisin with the sriracha and set aside.",
+      "uses": [
+        "100 g | Hoisin sauce",
+        "25 | Sriracha"
+      ]
+    },
+    {
+      "step": "Finely shred the spring onions and julienne the cucumber.",
+      "uses": [
+        "2 | Spring onions",
+        "1 whole | Cucumber"
+      ]
+    },
+    {
+      "step": "Remove the bones from the chicken, they should just pull out, and slice or shred."
+    },
+    {
+      "step": "Microwave the pancakes for 45 seconds and enjoy!",
+      "uses": [
+        "10 | Chinese pancakes"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "750 kcal",
+    "Fat": "28g",
+    "Carbs": "66g",
+    "Protein": "59g",
+    "Fibre": "5g"
+  }
+}

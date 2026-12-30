@@ -1,0 +1,80 @@
+{
+  "name": "One-pan Creamy Spinach & Cod Orzo",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Fish"],
+  "carbType": ["Pasta"],
+  "photo": "one-pan-creamy-spinach-and-cod-orzo.jpg",
+  "source": "5030",
+  "ingredients": {
+    "Ingredients": [
+      "130 g | Orzo",
+      "400 g | Skinless cod fillets",
+      "100 g | Spinach",
+      "80 g | Petit pois",
+      "1 tbsp | Olive oil",
+      "3 | Garlic cloves",
+      "1 | Shallot",
+      "10 g | Dill",
+      "10 g | Fresh parsley",
+      "1 | Lemons",
+      "500 ml | Bone broth",
+      "10 g | Parmesan",
+      "60 g | 0% Greek yoghurt"
+    ]
+  },
+  "method": [
+    {
+      "step": "Season the cod with a generous amount of salt and set aside in the fridge. Finely chop the dill and parsley, reserving a few leaves for garnish. Finely chop with parsley stalks and peel and finely dice the shallot and garlic.",
+      "uses": [
+        "3 | Garlic cloves",
+        "1 | Shallot",
+        "10 g | Dill",
+        "10 g | Fresh parsley",
+        "400 g | Skinless cod fillets"
+      ]
+    },
+    {
+      "step": "Set a large lidded frying pan over a medium heat with the olive oil. Once hot, add the shallot, parsley stalks and garlic, seasoning generously, and cook for 3 mins until soft and translucent.",
+      "uses": [
+        "1 tbsp | Olive oil"
+      ]
+    },
+    {
+      "step": "Tip in the orzo and stir to coat. Pour in the bone broth, bring to a boil, then reduce the heat and simmer for 5 mins, stirring occasionally. Add the spinach and peas to the pan and mix through until wilted.",
+      "uses": [
+        "130 g | Orzo",
+        "500 ml | Bone broth",
+        "100 g | Spinach",
+        "80 g | Petit pois"
+      ]
+    },
+    {
+      "step": "Add the chopped herbs and lemon zest to the orzo with a tablespoon of grated parmesan, stirring to combine. Remove the cod fillets from the fridge and nestle them into the orzo. Cover with a lid and cook on low for 4–6 mins, until the fish is opaque and flakes easily and the orzo is al dente. Cooking time of the fish will vary, depending on how thick the fillets are so make sure to check.",
+      "uses": [
+        "400 g | Skinless cod fillets"
+      ]
+    },
+    {
+      "step": "Gently remove the fish from the pan and season the orzo with parmesan, lemon juice, salt and pepper to taste.",
+      "uses": [
+        "1 | Lemons"
+      ]
+    },
+    {
+      "step": "Serve the orzo in bowls, grate over the Parmesan, and top with the cod, a dollop of yoghurt, the reserved herbs, and the remaining lemon cut into wedges.",
+      "uses": [
+        "10 g | Parmesan",
+        "60 g | 0% Greek yoghurt"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "585 kcal",
+    "Fat": "11g",
+    "Carbs": "67g",
+    "Protein": "54g",
+    "Fibre": "8g"
+  }
+}

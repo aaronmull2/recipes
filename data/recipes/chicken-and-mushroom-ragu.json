@@ -1,0 +1,91 @@
+{
+  "name": "Chicken & Mushroom Ragu",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Chicken"],
+  "carbType": ["Pasta"],
+  "photo": "chicken-and-mushroom-ragu.jpg",
+  "source": "5030",
+  "intro": "A rich and umami packed chicken and mushroom ragu ready in 30 minutes.",
+  "ingredients": {
+    "For the ragu": [
+      "250 g | Chicken thigh mince",
+      "200 g | Shiitake mushrooms",
+      "3 | Garlic cloves, grated",
+      "300 g | Chicken bone broth",
+      "20 g | Butter",
+      "1 tbsp | Olive oil",
+      "60 g | Parmesan, grated"
+    ],
+    "To serve": [
+      "170 g | Spaghetti",
+      "Chives, sliced",
+      "1 | Lemon Juice, To taste",
+      "Salt, To taste",
+      "Black pepper, To taste"
+    ]
+  },
+  "method": [
+    {
+      "step": "Place a large saucepan of salted water onto boil.",
+      "uses": [
+        "Salt"
+      ]
+    },
+    {
+      "step": "For the chicken mince, I prefer to mince skinless boneless chicken thighs myself with a knife as I prefer the final texture. That said, it's a bit long and regular chicken mince works great here. If mincing your own chicken, just roughly chop with a knife, it doesn't have to be perfect.",
+      "uses": [
+        "250 g | Chicken thigh mince"
+      ]
+    },
+    {
+      "step": "Time to get everything prepped. Grate or mince the garlic, finely chop the chives, grate the parmesan and roughly chop the shitake mushrooms",
+      "uses": [
+        "200 g | Shiitake mushrooms",
+        "60 g | Parmesan",
+        "Chives",
+        "3 | Garlic cloves"
+      ]
+    },
+    {
+      "step": "For the ragu, preheat a large frying pan over a medium heat and once hot, add the olive oil and butter. Once the butter is foaming, add the chicken mince, press it into the pan, season with salt and leave to caramalise for a few minutes. Give it a mix until evenly browned and add your chopping mushrooms. Cook for another 4-5 minutes until the mushrooms begin to take on some colour. Finally, add the garlic and cook for another 2 minutes. Add the bone broth, making sure to scrape up any tasty bits from the bottom of the pan, drop the heat to low and let simmer while we cook the pasta.",
+      "uses": [
+        "1 tbsp | Olive oil",
+        "20 g | Butter",
+        "250 g | Chicken thigh mince",
+        "3 | Garlic cloves",
+        "200 g | Shiitake mushrooms"
+      ]
+    },
+    {
+      "step": "Once to pasta is al dente, transfer to the ragu while reserving a little bit of pasta water. Toss the pasta with a little pasta water until the ragu is fully incorporated into the pasta. Take off the heat and mix through the parmesan, tossing vigorously until emulsified. The parmesan will thicken the sauce so if it gets too dry, just add a little bit more pasta water so you maintain a lovely loose but glossy sauce, finally finish with the chives.",
+      "uses": [
+        "170 g | Spaghetti",
+        "60 g | Parmesan",
+        "Chives"
+      ]
+    },
+    {
+      "step": "The trick to making good pasta great is all in the final moments. Taste the ragu to the check seasoning and adjust with lemon juice, salt and black pepper. Before serving, check if the pasta sauce is the right texture, is it too loose or too dry? If it's a bit watery and loose just continue tossing or moving the pasta around the pan, over a low heat, until the sauce thickens. If it's too thick and not glossy enough, add a little more pasta water, a bit a time until you have the perfect consistency.",
+      "uses": [
+        "1 | Lemon Juice",
+        "Salt",
+        "Black pepper"
+      ]
+    },
+    {
+      "step": "Divide the pasta between warm bowls and finish with freshly grated parmesan and black pepper and serve alongside a green salad"
+    },
+    {
+      "step": "If you're freezing, just skip cooking the pasta and allow the ragu to cool before dividing between freezer bags, flattening out and freezing."
+    }
+  ],
+  "nutrition": {
+    "Calories": "733 kcal",
+    "Fat": "33g",
+    "Carbs": "66g",
+    "Protein": "50g",
+    "Fibre": "8.1g"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "name": "Courgette & Lemon Spaghetti with a Pan-Roasted Chicken Breast",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Chicken"],
+  "carbType": ["Pasta"],
+  "photo": "courgette-and-lemon-spaghetti-with-a-pan-roasted-chicken-breast.jpg",
+  "source": "5030",
+  "intro": "Fresh, zingy and indulgent, a perfect plate of pasta for the spring.",
+  "ingredients": {
+    "For the pasta": [
+      "150 g | Spaghetti",
+      "1 | Courgette",
+      "2 | Garlic cloves, grated",
+      "1 tsp | Chilli Flakes",
+      "30 g | Double cream",
+      "30 g | Light cream cheese",
+      "100 g | Chicken stock",
+      "50 g | Parmesan, grated",
+      "2 | Lemons",
+      "10 g | Basil leaves"
+    ],
+    "For the chicken": [
+      "1 tbsp | Olive oil",
+      "300 g | Chicken breast",
+      "Black pepper",
+      "Salt"
+    ],
+    "To serve": [
+      "Lemon Juice, to taste",
+      "Salt, to taste",
+      "Black Pepper, to taste",
+      "Parmesan, to finish"
+    ]
+  },
+  "method": [
+    {
+      "step": "Place a large saucepan of salted water onto boil.",
+      "uses": [
+        "Salt"
+      ]
+    },
+    {
+      "step": "Coarsely grate the courgette into a bowl, season with a good pinch of salt and set aside.",
+      "uses": [
+        "1 | Courgette"
+      ]
+    },
+    {
+      "step": "While you wait for the courgette to do its thing, butterfly the chicken breast and gently pound until it's an even thickness and season both sides with salt and pepper.",
+      "uses": [
+        "300 g | Chicken breast",
+        "Black pepper",
+        "Salt"
+      ]
+    },
+    {
+      "step": "Set a large frying pan over a medium heat, once hot, add the olive oil. Gently lay the chicken breasts into the pan and cook over a medium high heat for 3 minutes a side, or until cooked through. You want an internal temp of 69c. Remove from the pan to rest and kill the heat.",
+      "uses": [
+        "1 tbsp | Olive oil",
+        "300 g | Chicken breast"
+      ]
+    },
+    {
+      "step": "Now drop the pasta in the boiling, salted water and cook until al dente. Pop the grated courgette into a clean tea towel and squeeze out as much water as you can.",
+      "uses": [
+        "150 g | Spaghetti"
+      ]
+    },
+    {
+      "step": "Pop the chicken pan back onto the heat and add the cream, cream cheese, chilli flakes, garlic and stock and begin to reduce, scraping up any fond from the bottom of the pan. Once reduced by about 1/3rd, add the grated courgette and lemon zest.",
+      "uses": [
+        "30 g | Double cream",
+        "30 g | Light cream cheese",
+        "100 g | Chicken stock",
+        "2 | Garlic cloves",
+        "1 | Courgette",
+        "2 | Lemons"
+      ]
+    },
+    {
+      "step": "Transfer the pasta into the sauce and toss with some pasta water. Take off the heat and mix through the parmesan, tossing vigorously until emulsified. The parmesan will thicken the sauce so if it gets too dry, just add a little bit more pasta water so you maintain a lovely loose but glossy sauce, finally finish with the lemon juice. Don't be afraid you add more lemon juice, you want this quite zingy. Finally, toss through the basil leaves.",
+      "uses": [
+        "50 g | Parmesan",
+        "10 g | Basil leaves"
+      ]
+    },
+    {
+      "step": "The trick to making good pasta great is all in the final moments. Taste the sauce to the check seasoning and adjust with lemon juice, salt and black pepper. If it's too lemony, balance with salt and vice versa. Before serving, check if the pasta sauce is the right texture, is it too loose or too dry? If it's a bit watery and loose just continue tossing or moving the pasta around the pan, over a low heat, until the sauce thickens. If it's too thick and not glossy enough, add a little more pasta water, a bit a time until you have the perfect consistency."
+    },
+    {
+      "step": "Divide between 2 bowls, add the sliced chicken breast on top and finish with extra parm.",
+      "uses": [
+        "Parmesan"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "694 kcal",
+    "Fat": "27g",
+    "Carbs": "63g",
+    "Protein": "51g",
+    "Fibre": "4.4g"
+  }
+}

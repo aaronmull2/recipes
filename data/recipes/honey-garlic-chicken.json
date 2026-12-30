@@ -1,0 +1,74 @@
+{
+  "name": "Honey Garlic Chicken",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Chicken"],
+  "carbType": ["Rice"],
+  "photo": "honey-garlic-chicken.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the chicken": [
+      "450 g | Boneless skin-on chicken thighs",
+      "1 tbsp | Honey",
+      "1 tbsp | Soy sauce",
+      "1 tbsp | Rice vinegar",
+      "6 | Garlic cloves, finely chopped",
+      "1 tbsp | Butter",
+      "Black pepper"
+    ],
+    "For the rice": [
+      "150 g | Sushi rice",
+      "180 g | Bone broth"
+    ],
+    "To serve": [
+      "Chives, finely sliced",
+      "Cucumber, sliced"
+    ]
+  },
+  "method": [
+    {
+      "step": "To cook the rice, rice the sushi rice under cold water until it runs clear, then drain. Add the rice and bone broth to a small saucepan, bring to a boil, cover, reduce to low and cook for 12 minutes. Turn off the heat and leave covered for another 12 minutes to steam.",
+      "uses": [
+        "150 g | Sushi rice",
+        "180 g | Bone broth"
+      ]
+    },
+    {
+      "step": "Season the chicken thighs lightly with salt. Place them skin-side down in a cold heavy pan, then turn the heat to medium-low. Let the fat slowly render and the skin turn crisp and golden, about 10 minutes. Flip and cook for 2 minutes more, then remove to rest.",
+      "uses": [
+        "450 g | Boneless skin-on chicken thighs"
+      ]
+    },
+    {
+      "step": "In the same pan melt the butter, add the garlic and cook until softened and beginning to caramelise.Add the soy, honey, rice vinegar and black pepper.",
+      "uses": [
+        "1 tbsp | Butter",
+        "6 | Garlic cloves",
+        "1 tbsp | Honey",
+        "1 tbsp | Soy sauce",
+        "1 tbsp | Rice vinegar",
+        "Black pepper"
+      ]
+    },
+    {
+      "step": "Let it bubble, then return the thighs to glaze in the sauce until sticky."
+    },
+    {
+      "step": "Slice the chicken."
+    },
+    {
+      "step": "Divide the rice between two bowls, top with the sliced chicken and spoon over the sauce. Finish with chives and sliced cucumbers.",
+      "uses": [
+        "Chives"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "725 kcal",
+    "Fat": "26g",
+    "Carbs": "68g",
+    "Protein": "53g",
+    "Fibre": "2g"
+  }
+}

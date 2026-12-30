@@ -1,0 +1,76 @@
+{
+  "name": "One-pan Creamy Sausage and Spinach Pasta",
+  "serves": 4,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Pork"],
+  "carbType": ["Pasta"],
+  "photo": "one-pan-creamy-sausage-and-spinach-pasta.jpg",
+  "source": "5030",
+  "ingredients": {
+    "Ingredients": [
+      "400 g | Pork mince, 5%",
+      "6 | Garlic cloves",
+      "2 | Onion",
+      "1 tbsp | Fennel seeds",
+      "1 tbsp | Dried oregano",
+      "1 tbsp | Dried chilli",
+      "2 tbsp | Olive oil",
+      "200 g | Spinach",
+      "300 g | Semi-skimmed milk",
+      "400 g | Bone broth",
+      "25 g | Basil",
+      "400 g | Orecchiette",
+      "100 g | Parmesan",
+      "1 | Lemon"
+    ]
+  },
+  "method": [
+    {
+      "step": "Add the spinach, milk, bone broth and basil to a blender and blend for 1 minute until smooth and vivid green. Set aside.",
+      "uses": [
+        "200 g | Spinach",
+        "300 g | Semi-skimmed milk",
+        "400 g | Bone broth",
+        "25 g | Basil"
+      ]
+    },
+    {
+      "step": "Set a large pan over a medium-high heat. Once hot, add the olive oil. Add the pork mince, press it into the base of the pan and leave for 3–4 minutes until nicely browned on one side. Break up with a spatula, then add the onion, garlic, fennel seeds, chilli, oregano, salt and black pepper and cook for a further 2–3 minutes.",
+      "uses": [
+        "2 tbsp | Olive oil",
+        "400 g | Pork mince",
+        "2 | Onion",
+        "6 | Garlic cloves",
+        "1 tbsp | Fennel seeds",
+        "1 tbsp | Dried chilli",
+        "1 tbsp | Dried oregano"
+      ]
+    },
+    {
+      "step": "Pour in the spinach and milk mixture and bring to a simmer. Add the orecchiette, making sure the pasta is just covered - add a splash of water if needed, just to cover. Bring back to a simmer, reduce the heat to low and pop the lid on. Cook for 12 minutes, then remove the lid, mix well and continue cooking for a further 2–3 minutes uncovered until the sauce has thickened and the pasta is al dente.",
+      "uses": [
+        "400 g | Orecchiette"
+      ]
+    },
+    {
+      "step": "While that cooks, grate the parmesan.",
+      "uses": [
+        "100 g | Parmesan"
+      ]
+    },
+    {
+      "step": "Remove from the heat, stir in the parmesan and mix well until you have a lovely creamy sauce. Season to taste with salt and lemon juice.",
+      "uses": [
+        "1 | Lemon"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "715 kcal",
+    "Fat": "21g",
+    "Carbs": "83g",
+    "Protein": "51g",
+    "Fibre": "4.3g"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Miso Chicken & Spinach Rice",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Chicken"],
+  "carbType": ["Rice"],
+  "photo": "miso-chicken-and-spinach-rice.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the chicken": [
+      "360 g | Boneless, skinless chicken thighs",
+      "60 g | Red miso",
+      "30 g | Honey",
+      "20 g | Soy sauce",
+      "1/2 | Lemon, juice",
+      "1 tsp | MSG, optional",
+      "Salt",
+      "Black pepper"
+    ],
+    "For the rice": [
+      "150 g | Sushi rice",
+      "150 ml | Water",
+      "60 g | Spinach",
+      "1 | Garlic cloves",
+      "10 g | Butter"
+    ],
+    "To serve": [
+      "2 | Egg yolks",
+      "1 Bunch | Chives, Sliced",
+      "Lemon wedges"
+    ]
+  },
+  "method": [
+    {
+      "step": "Pre-heat the grill to high."
+    },
+    {
+      "step": "Add the spinach, butter, water and garlic to a blender and blitz until vivid green, about 1 minute.",
+      "uses": [
+        "60 g | Spinach",
+        "10 g | Butter",
+        "150 ml | Water",
+        "1 | Garlic cloves"
+      ]
+    },
+    {
+      "step": "Rinse the sushi rice under cold water a few times until it runs clear, then drain. Add the rinsed rice to a small saucepan with the spinach water and bring to the boil. Once boiling, cover with a tight-fitting lid, turn the heat down to low and cook for 12 minutes. Turn off the heat and leave to steam (lid on) for another 12 minutes. Fluff.",
+      "uses": [
+        "150 g | Sushi rice"
+      ]
+    },
+    {
+      "step": "In a mixing bowl, whisk together the miso, honey, soy sauce, lemon juice, MSG (if using), a pinch of salt and some black pepper.",
+      "uses": [
+        "60 g | Red miso",
+        "30 g | Honey",
+        "20 g | Soy sauce",
+        "1/2 | Lemon, juice",
+        "1 tsp | MSG",
+        "Salt",
+        "Black pepper"
+      ]
+    },
+    {
+      "step": "Slice each chicken thigh into three strips, then toss through the miso marinade. Lay the chicken, without crowding the strips, onto an oven tray and spoon over any extra sauce.",
+      "uses": [
+        "360 g | Boneless, skinless chicken thighs"
+      ]
+    },
+    {
+      "step": "Grill for 10-15 minutes until charred and cooked through."
+    },
+    {
+      "step": "Serve the spinach rice in bowls, top with the grilled chicken and spoon over any sauce from the tray."
+    },
+    {
+      "step": "Finish with an egg yolk, chopped chives and a wedge of lemon.",
+      "uses": [
+        "2 | Egg yolks",
+        "1 Bunch | Chives",
+        "Lemon wedges"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "716 kcal",
+    "Fat": "21g",
+    "Carbs": "82g",
+    "Protein": "49g",
+    "Fibre": "3g"
+  }
+}

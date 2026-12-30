@@ -1,0 +1,107 @@
+{
+  "name": "Quick Beef Bulgogi",
+  "serves": 2,
+  "cook": 30,
+  "proteinType": ["Beef"],
+  "carbType": ["Rice"],
+  "photo": "quick-beef-bulgogi.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the rice": [
+      "120 g | Jasmine rice",
+      "150 g | Water"
+    ],
+    "For the beef": [
+      "375 g | Sirloin steak, thinly sliced",
+      "1 tbsp | Neutral oil",
+      "2 tbsp | Sesame seeds",
+      "3 tbsp | Dark soy sauce",
+      "2 tbsp | Rice vinegar, or Mirin",
+      "2 tbsp | Honey, or Brown Sugar",
+      "1 tbsp | Sesame oil",
+      "2 | Garlic cloves",
+      "1 tbsp | Fresh ginger",
+      "2 | Spring onions",
+      "1 pinch | Gochugaru, optional"
+    ],
+    "For the cucumbers": [
+      "1 | Cucumber, medium (about 200g)",
+      "1 tsp | Salt",
+      "2 tbsp | Rice vinegar",
+      "2 tbsp | Gochugaru",
+      "1 tbsp | Sugar",
+      "2 | Garlic cloves"
+    ],
+    "To serve": [
+      "1 | Spring onion",
+      "1 pinch | Sesame seeds"
+    ]
+  },
+  "method": [
+    {
+      "step": "Add the rice to a saucepan and rinse until the water runs clear. Drain, pour in the water, then bring to the boil. Cover with a lid and steam over a low heat for 12 mins. Take off the heat, fluff with a fork, cover again and let it rest for 10 mins before fluffing once more.",
+      "uses": [
+        "120 g | Jasmine rice",
+        "150 g | Water"
+      ]
+    },
+    {
+      "step": "Thinly slice the spring onions and white onion.",
+      "uses": [
+        "2 | Spring onions"
+      ]
+    },
+    {
+      "step": "In a bowl, mix together the dark soy sauce, vinegar or mirin, honey or sugar, sesame oil, garlic, ginger, spring onion whites and white onion.",
+      "uses": [
+        "3 tbsp | Dark soy sauce",
+        "2 tbsp | Rice vinegar",
+        "2 tbsp | Honey",
+        "1 tbsp | Sesame oil"
+      ]
+    },
+    {
+      "step": "Add the beef and toss to coat. Leave to marinate for 10–15 mins. If you don’t have sliced beef, you can pop it in the freezer for 20 minutes to help to slice it thinly.",
+      "uses": [
+        "375 g | Sirloin Steak"
+      ]
+    },
+    {
+      "step": "Smack the cucumbers and roughly chop. Toss with the salt and leave to rest for 10–15 mins, discard the excess liquid.",
+      "uses": [
+        "1 | Cucumber",
+        "1 tsp | Salt"
+      ]
+    },
+    {
+      "step": "Grate the garlic and slice the spring onion, then toss with the vinegar, gochugaru, sugar, garlic and spring onion. Set aside.",
+      "uses": [
+        "2 tbsp | Rice vinegar",
+        "2 tbsp | Gochugaru",
+        "1 tbsp | Sugar",
+        "2 | Garlic cloves",
+        "1 | Spring onion"
+      ]
+    },
+    {
+      "step": "Heat a large frying pan until ripping hot. Add the oil, then the beef in batches. Sear for 1–2 mins without touching to get that deep caramelisation, then stir-fry until just cooked - 2–3 mins total.",
+      "uses": [
+        "1 tbsp | Neutral oil"
+      ]
+    },
+    {
+      "step": "Divide the rice between two bowls, about 200g per person and pile the bulgogi beef on top, the cucumber kimchi and finish with sesame seeds and spring onion greens.",
+      "uses": [
+        "2 tbsp | Sesame seeds"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "709 kcal",
+    "Fat": "33g",
+    "Saturates": "28g",
+    "Carbs": "63g",
+    "Protein": "50g",
+    "Fibre": "2g"
+  }
+}

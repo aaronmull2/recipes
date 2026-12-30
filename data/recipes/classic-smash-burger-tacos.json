@@ -1,0 +1,84 @@
+{
+  "name": "Classic Smash Burger Tacos",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Beef"],
+  "carbType": ["Wraps"],
+  "source": "5030",
+  "ingredients": {
+    "For the tacos": [
+      "350 g | Lean beef mince",
+      "4 | American Cheese Slices",
+      "4 | Corn tortillas, Cool Chile Brand",
+      "2 tsp | Avocado oil spray",
+      "Salt, to season",
+      "Pepper, to season"
+    ],
+    "For the sauce": [
+      "20 g | Ketchup",
+      "20 g | American mustard",
+      "40 g | Light mayo",
+      "1 tbsp | Pickle juice",
+      "1 tsp | Salt",
+      "1 tsp | MSG"
+    ],
+    "To serve": [
+      "1/2 | Onion",
+      "1/4 | Iceberg lettuce",
+      "4 | Dill pickles, sliced"
+    ]
+  },
+  "method": [
+    {
+      "step": "Divide the beef mince into four balls and spread out evenly on the 4 corn tortillas. The meat is going to shrink when you cook it, so spread it as wide as possible.",
+      "uses": [
+        "350 g | Lean beef mince",
+        "4 | Corn tortillas"
+      ]
+    },
+    {
+      "step": "Mix all the sauce ingredients together in a small bowl and set aside.",
+      "uses": [
+        "20 g | Ketchup",
+        "20 g | American mustard",
+        "40 g | Light mayo",
+        "1 tbsp | Pickle juice",
+        "1 tsp | Salt",
+        "1 tsp | MSG"
+      ]
+    },
+    {
+      "step": "Shred the iceberg lettuce, dice the onion, and set aside. If you're pickles are whole, slice them lengthways.",
+      "uses": [
+        "1/4 | Iceberg lettuce",
+        "1/2 | Onion"
+      ]
+    },
+    {
+      "step": "Season the beef generously with salt and pepper and heat a non-stick frying pan over high heat. Once hot, spray with oil and place a taco, beef-side down, into the pan. Using a weight, press the taco into the pan. Cook for 2-3 minutes until crispy, then flip, top with cheese, and cook for 1 more minute. Repeat with the remaining tacos.",
+      "uses": [
+        "Salt",
+        "Pepper",
+        "2 tsp | Avocado oil spray",
+        "4 | American Cheese Slices"
+      ]
+    },
+    {
+      "step": "The cheese will likely melt on its own, but if desired, add a few drops of water to the pan and cover with a lid for 30 seconds."
+    },
+    {
+      "step": "Place 2 tacos on each plate, pour over the sauce, add the pickles, and finish with lettuce and onion.",
+      "uses": [
+        "4 | Dill pickles"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "523 kcal",
+    "Fat": "23g",
+    "Carbs": "31g",
+    "Protein": "50g",
+    "Fibre": "2g"
+  }
+}

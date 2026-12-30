@@ -1,0 +1,102 @@
+{
+  "name": "Chilli Cheeseburger with Grilled Baby Gem",
+  "serves": 2,
+  "prep": 20,
+  "cook": 10,
+  "proteinType": ["Beef"],
+  "carbType": ["Bread"],
+  "photo": "chilli-cheeseburger-with-grilled-baby-gem.jpg",
+  "source": "5030",
+  "intro": "A perfect burger you can eat everyday of the week.",
+  "ingredients": {
+    "For the burger": [
+      "350 g | Beef mince, 5%",
+      "2 | Burger bun",
+      "4 | American cheese slices",
+      "1 tbsp | Beef tallow or vegetable oil",
+      "1 | White onion",
+      "5 | Guindilla peppers",
+      "8 Slices | Pickled jalapeños"
+    ],
+    "For the sauce": [
+      "40 g | Light mayo",
+      "2 tbsp | American mustard",
+      "2 tbsp | Ketchup",
+      "2 tbsp | Pickle brine",
+      "1 tsp | Salt",
+      "1 tsp | MSG"
+    ],
+    "For the lettuce": [
+      "2 | Baby gem",
+      "2 tsp | Dijon mustard",
+      "3 tsp | White wine vinegar",
+      "2 tsp | Water",
+      "Chives",
+      "Salt",
+      "Pepper"
+    ]
+  },
+  "method": [
+    {
+      "step": "Form the beef into balls or patties and set aside and preheat a large, heavy bottomed pan over a low heat.",
+      "uses": [
+        "350 g | Beef mince"
+      ]
+    },
+    {
+      "step": "Mix all the burger sauce ingredients and set aside. Finely slice the onion and drain the chillies.",
+      "uses": [
+        "40 g | Light mayo",
+        "2 tbsp | American mustard",
+        "2 tbsp | Ketchup",
+        "2 tbsp | Pickle brine",
+        "1 tsp | Salt",
+        "1 tsp | MSG",
+        "1 | White onion",
+        "5 | Guindilla peppers",
+        "8 Slices | Pickled jalapeños"
+      ]
+    },
+    {
+      "step": "Slice the baby gems lengthwise and prepare the dressing. Mix together the dijon, white wine vinegar, salt and sliced chives.",
+      "uses": [
+        "2 | Baby gem",
+        "2 tsp | Dijon mustard",
+        "3 tsp | White wine vinegar",
+        "1 tsp | Salt",
+        "Chives"
+      ]
+    },
+    {
+      "step": "To cook the burger, turn the heat up to maximum and add the beef tallow or neutral oil. Season the beef patties heavily and add the pan, pressing down but making sure not to smash too thin, you're just trying to achieve maximum surface contact. After about 2 minutes, flip and add the cheese and cover with a splash of water to melt. Remove and allow to rest for a few minutes.",
+      "uses": [
+        "1 tbsp | Beef tallow or vegetable oil",
+        "350 g | Beef mince",
+        "4 | American cheese slices",
+        "2 tsp | Water"
+      ]
+    },
+    {
+      "step": "In the same pan, press the open side of the lettuce into the hot pan until charred and slightly soft, dress ithe sauce and set aside.",
+      "uses": [
+        "2 | Baby gem"
+      ]
+    },
+    {
+      "step": "Toast the buns and start to build. Sauce on the bottom, sliced onions then the burger, pickled chillies and more sauce. Plate up alongside the lettuce and enjoy.",
+      "uses": [
+        "2 | Burger bun",
+        "1 | White onion",
+        "5 | Guindilla peppers",
+        "8 Slices | Pickled jalapeños"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "607 kcal",
+    "Fat": "28g",
+    "Carbs": "37g",
+    "Protein": "52g",
+    "Fibre": "1.9g"
+  }
+}

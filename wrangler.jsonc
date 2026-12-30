@@ -1,0 +1,11 @@
+{
+  // Cloudflare settings. The name becomes part of the address: arnside-recipes.<your-account>.workers.dev
+  "name": "arnside-recipes",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false, // extra preview addresses would each need their own login protection
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

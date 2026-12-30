@@ -1,0 +1,74 @@
+{
+  "name": "Soy Glazed Steak with Broccoli Rice",
+  "serves": 2,
+  "prep": 15,
+  "cook": 15,
+  "proteinType": ["Beef"],
+  "carbType": ["Rice"],
+  "photo": "soy-glazed-steak-with-broccoli-rice.jpg",
+  "source": "5030",
+  "intro": "A perfect rice bowl. Pan seared steak, glazed in an umami packed pan sauce and served with a rich garlic and broccoli rice.",
+  "ingredients": {
+    "For the rice": [
+      "120 g | Dry sushi rice",
+      "150 g | Bone broth",
+      "200 g | Tenderstem broccoli, chopped",
+      "1 tbsp | Butter",
+      "1 | Garlic clove, minced"
+    ],
+    "For the steak & sauce": [
+      "400 g | Rump steak",
+      "1 tbsp | Sake",
+      "1 tbsp | Mirin",
+      "1 tbsp | Soy sauce",
+      "200 ml | Bone broth"
+    ],
+    "To serve": [
+      "2 | Egg yolks",
+      "Urfa chilli flakes"
+    ]
+  },
+  "method": [
+    {
+      "part": "For the rice",
+      "step": "Rinse the sushi rice under cold water until it runs clear, then drain well. Add the rice, bone broth, butter and garlic to a small saucepan and stir to combine. Scatter the chopped broccoli evenly over the top. Bring to a boil, cover with a tight-fitting lid, reduce to low and cook for 12 minutes. Turn off the heat and let it steam for another 12 minutes without lifting the lid. Alternatively, cook as normal in a rice cooker.",
+      "uses": [
+        "120 g | Dry sushi rice",
+        "150 g | Bone broth",
+        "1 | Garlic clove",
+        "1 tbsp | Butter",
+        "200 g | Tenderstem broccoli"
+      ]
+    },
+    {
+      "part": "For the steak",
+      "step": "Pat the steak dry. Heat a frying pan over a high heat. Sear the steak, flipping every 45 seconds or so for 4-5 minutes in total for medium-rare (pull at 46c internal), or cook to your liking. Remove from the pan and rest for 5 minutes, then slice into thin strips.",
+      "uses": [
+        "400 g | Rump steak"
+      ]
+    },
+    {
+      "step": "In the same pan, allow it to cool for a minute, then add the sake, mirin, soy sauce and bone broth. Reduce until thick and glossy.",
+      "uses": [
+        "1 tbsp | Sake",
+        "1 tbsp | Mirin",
+        "1 tbsp | Soy sauce",
+        "200 ml | Bone broth"
+      ]
+    },
+    {
+      "step": "Divide the rice between bowls, top with the steak, spoon over the sauce and finish with an egg yolk and a pinch of urfa chilli flakes.",
+      "uses": [
+        "2 | Egg yolks",
+        "Urfa chilli flakes"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "698 kcal",
+    "Fat": "33g",
+    "Carbs": "50g",
+    "Protein": "52g",
+    "Fibre": "3.1g"
+  }
+}

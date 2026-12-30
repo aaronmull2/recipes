@@ -1,0 +1,61 @@
+{
+  "name": "Weeknight Bolognese",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Beef"],
+  "carbType": ["Pasta"],
+  "photo": "weeknight-bolognese.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the ragu": [
+      "300 g | Beef mince, 5%",
+      "1 tbsp | Olive oil",
+      "2 | Anchovy fillets",
+      "3 | Garlic cloves, sliced",
+      "1 tsp | Chilli flakes or chilli paste",
+      "1 tbsp | Tomato paste",
+      "100 g | Bone broth",
+      "1 | Onion",
+      "1 | Carrot",
+      "1 stick | Celery",
+      "1 | Bay leaf",
+      "1 sprig | Rosemary",
+      "200 g | Tinned tomatoes",
+      "30 g | Parmesan"
+    ],
+    "To serve": [
+      "180 g | Spaghetti",
+      "Parmesan, to finish"
+    ]
+  },
+  "method": [
+    { "step": "Place a large saucepan of salted water onto boil." },
+    {
+      "step": "Add the garlic, onion, carrot and celery to a food processor and pulse until finely chopped.",
+      "uses": ["3 | Garlic cloves", "1 | Onion", "1 | Carrot", "1 stick | Celery"]
+    },
+    {
+      "step": "Set a large frying pan over a medium heat, once hot, add the olive oil. Brown the beef mince for a few minutes, push over to one side and throw in the soffrito. Cook for a few more minutes before mixing everything together.",
+      "uses": ["1 tbsp | Olive oil", "300 g | Beef mince"]
+    },
+    {
+      "step": "Add the anchovies, chilli and tomato paste and cook for 5 minutes before adding the herbs, bone broth, and tinned tomatoes. Leave to simmer over a low heat while you cook the pasta.",
+      "uses": ["2 | Anchovy fillets", "1 tsp | Chilli flakes or chilli paste", "1 tbsp | Tomato paste", "1 sprig | Rosemary", "100 g | Bone broth", "200 g | Tinned tomatoes", "1 | Bay leaf", "180 g | Spaghetti"]
+    },
+    {
+      "step": "Once the pasta is al dente, add to the sauce with a small ladle of pasta water and toss vigorously until emulsified. Remove from the heat and toss through the parmesan until you have a thick, glossy sauce.",
+      "uses": ["30 g | Parmesan"]
+    },
+    { "step": "If it’s dry, add a little more water. If it’s too wet, return a low heat and keep tossing. Season with salt and black pepper to taste." },
+    { "step": "Divide between 2 bowls and finish with extra parm." },
+    { "step": "If you're freezing, just skip cooking the pasta and allow the ragu to cool before dividing between freezer bags, flattening out and freezing." }
+  ],
+  "nutrition": {
+    "Calories": "676 kcal",
+    "Fat": "19g",
+    "Carbs": "81g",
+    "Protein": "51g",
+    "Fibre": "5.7g"
+  }
+}

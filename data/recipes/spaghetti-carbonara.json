@@ -1,0 +1,72 @@
+{
+  "name": "Spaghetti Carbonara",
+  "serves": 2,
+  "prep": 15,
+  "cook": 15,
+  "proteinType": ["Pork", "Egg"],
+  "carbType": ["Pasta"],
+  "photo": "spaghetti-carbonara.jpg",
+  "source": "5030",
+  "ingredients": {
+    "Ingredients": [
+      "80 g | Pancetta, diced",
+      "2 | Eggs, whole",
+      "2 | Egg yolks",
+      "80 g | Parmesan, finely grated",
+      "Black pepper",
+      "220 g | Spaghetti",
+      "Salt",
+      "Parmesan, extra",
+      "Black pepper"
+    ]
+  },
+  "method": [
+    {
+      "step": "Bring a large pot of salted water to a boil and cook the spaghetti until al dente.",
+      "uses": [
+        "220 g | Spaghetti",
+        "Salt"
+      ]
+    },
+    {
+      "step": "Put the pancetta in a cold pan, set it over medium heat and let the fat slowly render until the pancetta is crisp and golden.",
+      "uses": [
+        "80 g | Pancetta"
+      ]
+    },
+    {
+      "step": "In a bowl, whisk the eggs, yolks and parmesan, then stir in a small splash of hot pasta water to loosen and emulsify.",
+      "uses": [
+        "2 | Eggs",
+        "2 | Egg yolks",
+        "80 g | Parmesan"
+      ]
+    },
+    {
+      "step": "When the pasta is ready, reserve more cooking water and drain."
+    },
+    {
+      "step": "Add the spaghetti to the pancetta pan and immediately reduce the heat to very low."
+    },
+    {
+      "step": "Pour in the egg mixture and stir continuously, letting the gentle heat thicken the sauce without scrambling."
+    },
+    {
+      "step": "Add extra pasta water as needed until it becomes silky and coats the pasta."
+    },
+    {
+      "step": "Season generously with black pepper, divide between bowls and finish with extra parmesan.",
+      "uses": [
+        "Black pepper",
+        "Parmesan"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "850 kcal",
+    "Fat": "36g",
+    "Carbs": "79g",
+    "Protein": "50g",
+    "Fibre": "2g"
+  }
+}

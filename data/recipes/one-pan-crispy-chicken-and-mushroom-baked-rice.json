@@ -1,0 +1,92 @@
+{
+  "name": "One-pan Crispy Chicken & Mushroom Baked Rice",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Chicken"],
+  "carbType": ["Rice"],
+  "photo": "one-pan-crispy-chicken-and-mushroom-baked-rice.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the rice": [
+      "300 g | Boneless, skin-on chicken thighs",
+      "120 g | Sushi rice",
+      "175 g | Chicken bone broth",
+      "40 g | White wine",
+      "4 | Garlic cloves",
+      "20 g | Ginger",
+      "200 g | Mushrooms",
+      "1 tbsp | Butter",
+      "4 | Spring onions"
+    ],
+    "For the sauce": [
+      "150 g | 0% Fage Greek yoghurt",
+      "1 tbsp | Pickled jalapeños",
+      "1 tbsp | Jalapeño liquid",
+      "1 tbsp | Tahini",
+      "20 g | Coriander",
+      "1 tbsp | Soy sauce"
+    ],
+    "For the cucumbers": [
+      "1 | Large cucumber",
+      "1 tsp | Salt",
+      "1 tbsp | Rice wine vinegar"
+    ]
+  },
+  "method": [
+    {
+      "step": "Preheat the oven to 220°C with max grill."
+    },
+    {
+      "step": "Slice the chicken thighs into 3 pieces each and pat dry with a paper towel. Lay skin-side down in a large, heavy-bottomed oven-safe pan and set over a medium heat. Once hot, increase to high and cook on one side for 5–6 minutes until golden brown. Remove from the pan and set aside, leaving the fat behind.",
+      "uses": [
+        "300 g | Boneless, skin-on chicken thighs"
+      ]
+    },
+    {
+      "step": "While the chicken cooks, grate the garlic and ginger, slice or tear the mushrooms, slice the spring onions and wash and drain the rice. Using a mandolin, finely slice the cucumber and toss with the salt and vinegar. Set aside.",
+      "uses": [
+        "4 | Garlic cloves",
+        "20 g | Ginger",
+        "200 g | Mushrooms",
+        "4 | Spring onions",
+        "120 g | Sushi rice",
+        "1 | Large cucumber",
+        "1 tsp | Salt",
+        "1 tbsp | Rice wine vinegar"
+      ]
+    },
+    {
+      "step": "Add the mushrooms and butter to the pan and cook for 4–5 minutes until most of the moisture has evaporated and they begin to colour. Add the ginger and garlic and cook for 2–3 minutes. Add the washed rice and toast for 1 minute before adding the wine and reducing by half. Pour in the bone broth and bring to a simmer. Pop the lid on, reduce the heat to low and cook for 12 minutes.",
+      "uses": [
+        "1 tbsp | Butter",
+        "40 g | White wine",
+        "175 g | Chicken bone broth"
+      ]
+    },
+    {
+      "step": "Remove the lid, top with the chicken and bake for 10 minutes until slightly golden."
+    },
+    {
+      "step": "While that bakes, make the yoghurt. Finely chop the coriander and mince the jalapenos. Mix through the yoghurt with the tahini, pickling liquid and a pinch of salt.",
+      "uses": [
+        "1 tbsp | Pickled jalapeños",
+        "1 tbsp | Jalapeño liquid",
+        "1 tbsp | Tahini",
+        "20 g | Coriander",
+        "1 tbsp | Soy sauce",
+        "150 g | 0% Fage Greek yoghurt"
+      ]
+    },
+    {
+      "step": "Scatter over the spring onions and serve with the pickled cucumbers and sauce."
+    }
+  ],
+  "nutrition": {
+    "Calories": "799 kcal",
+    "Fat": "32g",
+    "Carbs": "66g",
+    "Protein": "60g",
+    "Fibre": "5.4g"
+  }
+}

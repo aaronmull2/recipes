@@ -1,0 +1,101 @@
+{
+  "name": "Salmon Teriyaki-ish Rice",
+  "serves": 2,
+  "prep": 15,
+  "cook": 15,
+  "proteinType": ["Fish"],
+  "carbType": ["Rice"],
+  "photo": "salmon-teriyaki-ish-rice.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the salmon": [
+      "2 | Salmon fillets, about 200g each, skinless and boneless",
+      "2 tbsp | Soy sauce",
+      "2 tbsp | Mirin",
+      "2 tsp | Maple syrup",
+      "1 tsp | Avocado oil",
+      "1 tsp | Salt"
+    ],
+    "For the rice": [
+      "135 g | Sushi rice",
+      "150 ml | Water, Use 180g if using Dashi Powder",
+      "100 g | Shiitake mushrooms",
+      "1 | Garlic clove",
+      "2 tbsp | Shiro dashi, or 1 tsp dashi powder plus 2 tbsp extra water",
+      "1 pinch | Salt"
+    ],
+    "For the salad": [
+      "1 | Cucumber",
+      "1 tbsp | Rice vinegar",
+      "2 tsp | Soy sauce",
+      "1 tbsp | Gochugaru",
+      "1 pinch | Salt"
+    ],
+    "To serve": [
+      "Chives or spring onions, finely sliced",
+      "Lemon wedges"
+    ]
+  },
+  "method": [
+    {
+      "step": "Rinse the sushi rice under cold water until the water runs clear, then drain well. Dice the shiitake and grate the garlic.",
+      "uses": [
+        "135 g | Sushi rice",
+        "100 g | Shiitake mushrooms",
+        "1 | Garlic clove"
+      ]
+    },
+    {
+      "step": "Put the rice, mushrooms, garlic, water, shiro dashi and a pinch of salt in a small saucepan and bring to a simmer over a medium heat. Cover with a tight-fitting lid, turn the heat to low and cook for 16 minutes. Turn off the heat and leave it to steam, lid on, for another 10 minutes.",
+      "uses": [
+        "150 ml | Water",
+        "2 tbsp | Shiro dashi",
+        "1 tsp | Salt"
+      ]
+    },
+    {
+      "step": "While the rice cooks, mix the soy sauce, mirin and maple syrup in a small bowl.",
+      "uses": [
+        "2 tbsp | Soy sauce",
+        "2 tbsp | Mirin",
+        "2 tsp | Maple syrup"
+      ]
+    },
+    {
+      "step": "For the salad, finely slice the cucumber on a mandoline and toss in a bowl with a pinch of salt. Set aside for 5 minutes, then squeeze out the excess moisture and mix with the rice vinegar, soy sauce and gochugaru.",
+      "uses": [
+        "1 | Cucumber",
+        "1 pinch | Salt",
+        "1 tbsp | Rice vinegar",
+        "2 tsp | Soy sauce",
+        "1 tbsp | Gochugaru"
+      ]
+    },
+    {
+      "step": "Once the rice is off the heat and steaming, season the salmon with a little salt. Heat the avocado oil in a non- stick pan over a high heat and cook the salmon for 2–3 minutes on each side until golden and crisp, then lift it out onto a plate.",
+      "uses": [
+        "2 | Salmon fillets",
+        "1 pinch | Salt",
+        "1 tsp | Avocado oil"
+      ]
+    },
+    {
+      "step": "Take the pan off the heat for 30 seconds, then put it back on a low heat, pour in the glaze and let it bubble for about a minute until syrupy. Return the salmon and turn it through the glaze until well coated, or pour the glaze over the salmon on the plate."
+    },
+    {
+      "step": "Fluff the rice with a fork and divide between two plates. Top with the salmon and spoon over any glaze left in the pan. Add the cucumber salad on the side, finish with chives or spring onions and serve with a lemon wedge.",
+      "uses": [
+        "Chives or spring onions",
+        "Lemon wedges"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "765 kcal",
+    "Fat": "33g",
+    "Carbs": "70g",
+    "Protein": "50g",
+    "Fibre": "6g"
+  },
+  "notes": "If using dashi powder in the rice, increase the water to 175ml for the rice."
+}

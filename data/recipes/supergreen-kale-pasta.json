@@ -1,0 +1,80 @@
+{
+  "name": "Supergreen Kale Pasta",
+  "serves": 2,
+  "prep": 15,
+  "cook": 15,
+  "proteinType": ["Chicken"],
+  "carbType": ["Pasta"],
+  "photo": "supergreen-kale-pasta.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the sauce": [
+      "300 g | Cavolo nero",
+      "3 | Garlic cloves",
+      "160 g | Cottage cheese",
+      "40 g | Light cream cheese",
+      "40 g | Parmesan",
+      "1 pinch | Dried chilli flakes",
+      "1 | Lemon",
+      "Salt"
+    ],
+    "To serve": [
+      "200 g | Fusilli pasta",
+      "150 g | Cooked shredded chicken",
+      "10 g | Parmesan, to serve",
+      "1 | Olive oil drizzle, optional"
+    ]
+  },
+  "method": [
+    {
+      "step": "Bring a large saucepan of salted water to the boil. Strip the cavolo nero leaves from their stems and give them a rinse. Peel the garlic cloves. Zest and juice the lemon. Grate the Parmesan.",
+      "uses": [
+        "300 g | Cavolo nero",
+        "3 | Garlic cloves",
+        "Salt",
+        "1 | Lemon",
+        "40 g | Parmesan"
+      ]
+    },
+    {
+      "step": "Chuck the cavolo nero and garlic into the boiling water. Boil for 2 -3 minutes until tender, then drain and leave to cool slightly, or refresh in iced water if you want to lock in the colour."
+    },
+    {
+      "step": "Squeeze out any excess water from the cavolo nero, then chuck it into a blender with the garlic, cottage cheese, soft cheese, 50g grated Parmesan, a pinch of salt and pepper, and a couple of tablespoons of the blanching water. Blitz until smooth, adding more water if it’s not blending.",
+      "uses": [
+        "160 g | Cottage cheese",
+        "40 g | Light cream cheese"
+      ]
+    },
+    {
+      "step": "Bring the same pan of water back to the boil and cook the pasta following pack instructions until al dente.",
+      "uses": [
+        "200 g | Fusilli pasta"
+      ]
+    },
+    {
+      "step": "Tip the drained pasta into a large bowl. Pour over the green sauce and toss until fully coated."
+    },
+    {
+      "step": "Add the shredded chicken and chilli flakes and toss again to warm it through, if it’s still a bit cold, pop the bowl over the hot saucepan to gently heat. If the sauce feels too loose, just keep tossing.",
+      "uses": [
+        "150 g | Cooked shredded chicken",
+        "1 pinch | Dried chilli flakes"
+      ]
+    },
+    {
+      "step": "Squeeze over the lemon juice, season to taste and serve with the remaining Parmesan, a drizzle of olive oil and a pinch of chilli flakes.",
+      "uses": [
+        "10 g | Parmesan",
+        "1 | Olive oil drizzle"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "632 kcal",
+    "Fat": "13g",
+    "Carbs": "70g",
+    "Protein": "56g",
+    "Fibre": "8g"
+  }
+}

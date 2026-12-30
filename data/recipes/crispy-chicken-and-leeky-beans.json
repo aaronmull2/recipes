@@ -1,0 +1,83 @@
+{
+  "name": "Crispy Chicken & Leeky Beans",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Chicken"],
+  "carbType": ["Beans"],
+  "photo": "crispy-chicken-and-leeky-beans.jpg",
+  "source": "5030",
+  "ingredients": {
+    "Ingredients": [
+      "400 g | Chicken thighs, skin-on and boneless",
+      "Salt",
+      "Pepper",
+      "2 | Leeks, sliced",
+      "2 tsp | White vinegar",
+      "120 ml | Chicken stock",
+      "1 tbsp | Dijon mustard",
+      "1 tbsp | Crème fraîche",
+      "30 g | Parmesan, finely grated",
+      "400 g | Butterbeans, drained",
+      "3 | Garlic cloves",
+      "1 tsp | Chilli flakes",
+      "1 handful | Parsley, small, chopped",
+      "1 handful | Dill, small, chopped",
+      "1/4 | Leek, julienned",
+      "1 tbsp | Lemon juice"
+    ]
+  },
+  "method": [
+    {
+      "step": "Remove the bones from the chicken thighs, if you like. Season with salt and lay the thighs skin-side down into a cold pan, place over a medium heat and let them cook without moving until the skin is deeply golden and crisp, about 8 -12 minutes. Flip and cook through on the second side, then lift onto a board to rest, reserving the fat in the pan.",
+      "uses": [
+        "400 g | Chicken thighs",
+        "Salt"
+      ]
+    },
+    {
+      "step": "Slice the leeks in half lengthwise and finely slice the greens into half moons. For the whites, finely slice lengthwise or julienne into strips and set aside for later. Finely slice the garlic, pick the herbs and grate the parmesan.",
+      "uses": [
+        "2 | Leeks",
+        "1/4 | Leek"
+      ]
+    },
+    {
+      "step": "Add the sliced leeks and garlic to the same pan and let them soften in the rendered chicken fat. Once soft and fragrant, add the dijon mustard and chilli flakes and cook for the another few minutes.",
+      "uses": [
+        "2 | Leeks",
+        "1 tbsp | Dijon mustard"
+      ]
+    },
+    {
+      "step": "Add the beans chicken stock and simmer until thick and glossy. Reduce the heat and stir through the parmesan and crème fraîche so the sauce becomes nice and creamy. Season to taste with vinegar, salt and black pepper.",
+      "uses": [
+        "120 ml | Chicken stock",
+        "1 tbsp | Crème fraîche",
+        "30 g | Parmesan",
+        "400 g | Butterbeans",
+        "2 tsp | White vinegar",
+        "Salt",
+        "Pepper"
+      ]
+    },
+    {
+      "step": "Mix the parsley, dill, julienned leek and lemon juice in a small bowl.",
+      "uses": [
+        "1 handful | Parsley",
+        "1 handful | Dill",
+        "1 tbsp | Lemon juice"
+      ]
+    },
+    {
+      "step": "Divide the beans between two bowls, top with the sliced chicken thighs and finish with the herb salad. Serve with lemon wedges and enjoy."
+    }
+  ],
+  "nutrition": {
+    "Calories": "639 kcal",
+    "Fat": "32g",
+    "Carbs": "34g",
+    "Protein": "55g",
+    "Fibre": "7.5g"
+  }
+}

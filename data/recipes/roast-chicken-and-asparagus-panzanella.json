@@ -1,0 +1,74 @@
+{
+  "name": "Roast Chicken & Asparagus Panzanella",
+  "serves": 3,
+  "prep": 15,
+  "cook": 15,
+  "proteinType": ["Chicken"],
+  "carbType": ["Bread", "Beans"],
+  "photo": "roast-chicken-and-asparagus-panzanella.jpg",
+  "source": "5030",
+  "ingredients": {
+    "Ingredients": [
+      "450 g | Skin-on Chicken Thighs",
+      "100 g | Sourdough Bread",
+      "2 | Courgette",
+      "300 g | Large Tomatoes",
+      "1 bunch | Asparagus",
+      "1 tbsp | Capers",
+      "1/2 bunch | Basil",
+      "1/2 bunch | Parsley",
+      "200 g | Queen butterbeans",
+      "1 tsp | Dried oregano",
+      "Chicken resting juices",
+      "2 tbsp | Extra Virgin Olive Oil",
+      "1 tbsp | Salt, to taste",
+      "2 tbsp | Red Wine Vinegar",
+      "30 g | Parmigiano Reggiana extra, 30 month",
+      "Black Pepper, to taste"
+    ]
+  },
+  "method": [
+    {
+      "step": "Preheat the oven to 210°C. Lightly oil the chicken thighs on a baking sheet and season with salt. Pop in the oven for 20 minutes until golden and cooked through. Remove and let cool.",
+      "uses": [
+        "450 g | Skin-on Chicken Thighs",
+        "2 tbsp | Extra Virgin Olive Oil",
+        "1 tbsp | Salt"
+      ]
+    },
+    {
+      "step": "On a separate baking sheet, toss the asparagus with a little oil and salt and roast for 10 minutes, allowing it to cool afterward.",
+      "uses": [
+        "1 bunch | Asparagus"
+      ]
+    },
+    {
+      "step": "Cut or tear the bread into cubes. Once the chicken is ready, transfer it to a plate to rest and remove the skin. Toss the bread in the chicken fat on the tray, season with salt, and add the skin back to the tray. Roast until golden and crispy.",
+      "uses": [
+        "100 g | Sourdough Bread"
+      ]
+    },
+    {
+      "step": "Roughly chop the tomatoes, shave the courgette, cut the asparagus into 2 inch bits, and shred the chicken.",
+      "uses": [
+        "300 g | Large Tomatoes",
+        "2 | Courgette"
+      ]
+    },
+    {
+      "step": "Throw everything into a bowl, shave in the parmesan, and add in the olive oil, oregano, a good pinch of salt and the red wine vinegar. Divide between the plates and finish with the chicken skin and extra parmesan.",
+      "uses": [
+        "1 tsp | Dried oregano",
+        "2 tbsp | Red Wine Vinegar",
+        "30 g | Parmigiano Reggiana extra"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "662 kcal",
+    "Fat": "35g",
+    "Carbs": "42g",
+    "Protein": "52g",
+    "Fibre": "10g"
+  }
+}

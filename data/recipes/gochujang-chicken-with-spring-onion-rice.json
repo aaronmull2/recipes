@@ -1,0 +1,82 @@
+{
+  "name": "Gochujang Chicken with Spring Onion Rice",
+  "serves": 2,
+  "prep": 10,
+  "cook": 20,
+  "proteinType": ["Chicken"],
+  "carbType": ["Rice"],
+  "photo": "gochujang-chicken-with-spring-onion-rice.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the chicken": [
+      "500 g | Chicken thigh fillets, skinless and boneless, sliced into thirds",
+      "2 tbsp | Gochujang",
+      "1 tbsp | Soy sauce",
+      "1 tbsp | Rice vinegar",
+      "1 tsp | Honey",
+      "1 1/2 tsp | MSG"
+    ],
+    "For the rice": [
+      "120 g | Sushi rice",
+      "150 g | Water",
+      "10 g | Salted butter",
+      "2 | Garlic cloves, sliced",
+      "1 inch | Fresh ginger, chopped",
+      "1 bunch | Spring onions"
+    ],
+    "To serve": [
+      "150 g | White cabbage, finely shredded",
+      "Ice water",
+      "Sesame seeds",
+      "Lime"
+    ]
+  },
+  "method": [
+    {
+      "step": "Mix the gochujang, soy sauce, rice vinegar, honey, and MSG and set aside. Cut the chicken into bite sized pieces.",
+      "uses": [
+        "500 g | Chicken thigh fillets",
+        "2 tbsp | Gochujang",
+        "1 tbsp | Soy sauce",
+        "1 tbsp | Rice vinegar",
+        "1 tsp | Honey",
+        "1 1/2 tsp | MSG"
+      ]
+    },
+    {
+      "step": "Add the rice to a saucepan and rinse until the water runs clear. Drain, pour in the water, add the butter, sliced spring onions, grated ginger and garlic, then bring to the boil. Cover with a lid and steam over a low heat for 12 mins. Take off the heat, fluff with a fork, cover again and let it rest for 10 mins before fluffing once more.",
+      "uses": [
+        "120 g | Sushi rice",
+        "150 g | Water",
+        "10 g | Salted butter",
+        "2 | Garlic cloves",
+        "1 inch | Fresh ginger",
+        "1 bunch | Spring onions"
+      ]
+    },
+    {
+      "step": "For the iced cabbage, place finely shredded cabbage in a bowl of ice water for a crispy texture.",
+      "uses": [
+        "150 g | White cabbage",
+        "Ice water"
+      ]
+    },
+    {
+      "step": "Preheat a large frying over a medium heat, turn up to high and add the avocado oil followed by chicken. Cook for 8-10 minutes, until golden brown. Reduce the heat and pour in the sauce, gently reducing until sticky and glossy."
+    },
+    {
+      "step": "Serve the chicken over the flavored sushi rice, topped with iced cabbage, sesame seeds, and lime.",
+      "uses": [
+        "Sesame seeds",
+        "Lime"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "744 kcal",
+    "Fat": "26g",
+    "Carbs": "75g",
+    "Protein": "52g",
+    "Fibre": "2g"
+  }
+}

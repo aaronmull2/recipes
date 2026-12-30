@@ -1,0 +1,11 @@
+node_modules/
+.wrangler/
+
+# Made by "npm run build"
+dist/
+
+# Private: never upload
+data/users.json
+pdfs/
+.env*
+.dev.vars*

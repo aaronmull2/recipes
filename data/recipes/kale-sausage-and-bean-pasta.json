@@ -1,0 +1,102 @@
+{
+  "name": "Kale, Sausage & Bean Pasta",
+  "serves": 2,
+  "prep": 15,
+  "cook": 15,
+  "proteinType": ["Pork"],
+  "carbType": ["Pasta", "Beans"],
+  "photo": "kale-sausage-and-bean-pasta.jpg",
+  "source": "5030",
+  "ingredients": {
+    "For the pasta": [
+      "150 g | Small pasta",
+      "1 tbsp | Olive oil",
+      "300 g | Fennel sausage",
+      "150 g | Cannellini beans",
+      "250 g | Chicken bone broth",
+      "50 g | Parmesan, grated",
+      "3 | Garlic cloves, grated",
+      "150 g | Cavolo nero or kale",
+      "2 | Red chillies"
+    ],
+    "To finish": [
+      "1 | Lemon",
+      "Salt",
+      "Black pepper",
+      "Parmesan"
+    ]
+  },
+  "method": [
+    {
+      "step": "Place a large saucepan of salted water onto boil, remove the stalk from the Cavolo Nero and roughly slice the greens.",
+      "uses": [
+        "Salt",
+        "150 g | Cavolo nero or kale"
+      ]
+    },
+    {
+      "step": "Blanch the Cavolo Nero in the boiling water for 3 minutes, until tender, remove and rinse under cold water. Squeeze out any excess water from the Cavolo Nero and set aside.",
+      "uses": [
+        "150 g | Cavolo nero or kale"
+      ]
+    },
+    {
+      "step": "Remove the sausage casings and crumble the meat. Slice the garlic and chillies and grate the parmesan.",
+      "uses": [
+        "300 g | Fennel sausage",
+        "50 g | Parmesan",
+        "3 | Garlic cloves",
+        "2 | Red chillies"
+      ]
+    },
+    {
+      "step": "Set a large frying pan over a medium heat, once hot, add the olive oil and the crumbled sausage meat. Cook until well browned and crispy, breaking it up as it cooks. Now addd the garlic and chillies and cook for a few minutes until soft and fragrant.",
+      "uses": [
+        "1 tbsp | Olive oil",
+        "300 g | Fennel sausage",
+        "3 | Garlic cloves",
+        "2 | Red chillies"
+      ]
+    },
+    {
+      "step": "Drop the pasta in the salted water and cook until al dente. While that cooks, add the cavolo, beans and bone broth into the sausage pan, making sure to scrape up the fond.",
+      "uses": [
+        "150 g | Cannellini beans",
+        "250 g | Chicken bone broth",
+        "150 g | Cavolo nero or kale",
+        "150 g | Small pasta"
+      ]
+    },
+    {
+      "step": "Once the pasta is al dente, add it to the pan with the sauce, with a small ladle of pasta water and toss until emulsified."
+    },
+    {
+      "step": "Remove from the heat and toss through the parmesan and lemon juice until you have a thick, glossy sauce.",
+      "uses": [
+        "50 g | Parmesan",
+        "1 | Lemon"
+      ]
+    },
+    {
+      "step": "If it’s dry, add a little more water. If it’s too wet, return to a low heat and keep tossing. Season with salt, black pepper and lemon juice to taste.",
+      "uses": [
+        "Black pepper",
+        "1 | Lemon",
+        "Salt"
+      ]
+    },
+    {
+      "step": "Divide between 2 bowls and finish with extra parmesan."
+    },
+    {
+      "step": "If you're freezing, just skip cooking the pasta and allow the ragu to cool before dividing between freezer bags, flattening out and freezing."
+    }
+  ],
+  "nutrition": {
+    "Calories": "750 kcal",
+    "Fat": "29g",
+    "Carbs": "77g",
+    "Protein": "50g",
+    "Fibre": "7g"
+  }
+}

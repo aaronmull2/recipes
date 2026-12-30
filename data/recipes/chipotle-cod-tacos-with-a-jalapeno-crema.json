@@ -1,0 +1,91 @@
+{
+  "name": "Chipotle Cod Tacos with a Jalapeno Crema",
+  "serves": 2,
+  "prep": 15,
+  "cook": 10,
+  "proteinType": ["Fish"],
+  "carbType": ["Wraps"],
+  "photo": "chipotle-cod-tacos-with-a-jalapeno-crema.jpg",
+  "source": "5030",
+  "intro": "Super quick, easy & fresh. Smokey cod with a crunchy cabbage slaw and a zingy Jalapeno Crema.",
+  "ingredients": {
+    "For the cod": [
+      "300 g | Cod fillets",
+      "6 | Lunchito tortilla taco wraps",
+      "20 g | Chipotle paste",
+      "10 g | Honey",
+      "10 g | Rice wine vinegar",
+      "Salt"
+    ],
+    "For the creme": [
+      "60 g | Skyr 0% yogurt",
+      "60 g | Cottage cheese",
+      "2 | Fresh jalapeño, Roughly Chopped",
+      "1 | Garlic clove, Roughly Chopped",
+      "1 handful | Coriander leaves",
+      "Lime juice, to taste",
+      "Salt, to taste"
+    ],
+    "Everything else": [
+      "1/2 | Hispi cabbage, shredded",
+      "1 | Shallot, finely sliced",
+      "1 | Red onion, finely sliced",
+      "30 g | Light mayo",
+      "2 tbsp | Jalapeno Crema",
+      "Salt",
+      "Crispy garlic, optional",
+      "Coriander, to garnish",
+      "Lime Wedges, To Garnish"
+    ]
+  },
+  "method": [
+    {
+      "step": "Add the chipotle paste, honey, rice wine vinegar and salt to a large bowl and mix well to combine. Slice to cod into strips and coat in the chipotle mix.",
+      "uses": [
+        "300 g | Cod fillets",
+        "20 g | Chipotle paste",
+        "10 g | Honey",
+        "10 g | Rice wine vinegar",
+        "Salt"
+      ]
+    },
+    {
+      "step": "Throw all the creme ingredients in a food processor and blend until green and smooth. Season with salt and lime juice to taste. Some pickled jalapenos in here are great if you've got them!",
+      "uses": [
+        "60 g | Skyr 0% yogurt",
+        "60 g | Cottage cheese",
+        "2 | Fresh jalapeño",
+        "1 | Garlic clove",
+        "1 handful | Coriander leaves",
+        "Lime juice",
+        "Salt"
+      ]
+    },
+    {
+      "step": "Shred the cabbage and slice the shallot. Mix with the mayo, salt and a few tablespoons of the salsa.",
+      "uses": [
+        "1/2 | Hispi cabbage",
+        "1 | Shallot",
+        "30 g | Light mayo",
+        "Salt",
+        "2 tbsp | Jalapeno Crema"
+      ]
+    },
+    {
+      "step": "Chuck the fish under a hot grill for 3-5 minutes, until just cooked through and slightly charred."
+    },
+    {
+      "step": "Toast your tortillas (a little less than mine) and build your taco. Garnish with crispy garlic and coriander. Finish with a squeeze of lime.",
+      "uses": [
+        "6 | Lunchito tortilla taco wraps"
+      ]
+    }
+  ],
+  "nutrition": {
+    "Calories": "501 kcal",
+    "Fat": "16g",
+    "Carbs": "44g",
+    "Protein": "45g",
+    "Fibre": "3.1g"
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- The one page used for every recipe. The build swaps each marker, like name or method below,
+     for the content of a file in data/recipes. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--title-->
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main>
+    <header class="recipe-head">
+      <div>
+        <a class="back" href="/">All recipes</a>
+        <h1><!--name--></h1>
+        <!--intro-->
+        <p class="facts"><!--facts--></p>
+        <!--source-->
+      </div>
+      <!--photo-->
+    </header>
+
+    <section>
+      <h2>Ingredients</h2>
+      <!--ingredients-->
+    </section>
+
+    <section>
+      <h2>Method</h2>
+      <ol class="checklist">
+<!--method-->
+      </ol>
+      <!--notes-->
+    </section>
+
+    <!--nutrition-->
+
+    <button type="button" id="reset">Clear all ticks</button>
+  </main>
+  <script src="/js/script.js"></script>
+</body>
+</html>

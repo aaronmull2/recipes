@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arnside Recipes</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- The light/dark slider is added to the left of this bar by script.js -->
+  <nav class="navbar">
+    <div class="navbar-links">
+      <!-- Cloudflare Access handles the login, so this only works on the live site. -->
+      <a href="/cdn-cgi/access/logout">Log out</a>
+    </div>
+  </nav>
+  <main>
+    <h1>Arnside Recipes</h1>
+    <div class="search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input type="search" id="search" placeholder="Search recipes" aria-label="Search recipes">
+      <button type="button" id="filter-button" aria-label="Filters" aria-expanded="false" aria-controls="filters">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span id="filter-count" hidden></span>
+      </button>
+    </div>
+
+    <!-- The protein and carb choices are added by script.js from the recipes themselves. -->
+    <div class="filters" id="filters" hidden>
+      <label>Protein <select id="filter-protein"><option value="">Any</option></select></label>
+      <label>Protein amount
+        <select id="filter-grams">
+          <option value="0">Any</option>
+          <option value="45">45g or more</option>
+          <option value="50">50g or more</option>
+          <option value="55">55g or more</option>
+          <option value="60">60g or more</option>
+        </select>
+      </label>
+      <label>Calories
+        <select id="filter-calories">
+          <option value="">Any</option>
+          <option value="550">550 or below</option>
+          <option value="650">650 or below</option>
+          <option value="750">750 or below</option>
+        </select>
+      </label>
+      <label>Carbs <select id="filter-carb"><option value="">Any</option></select></label>
+    </div>
+
+    <!-- The build fills this list from the files in data/recipes. -->
+    <ul class="recipes" id="recipes">
+<!--recipes-->
+    </ul>
+
+    <p id="no-results" hidden>No recipes match. Try changing the search or filters.</p>
+  </main>
+  <script src="/js/script.js"></script>
+</body>
+</html>
