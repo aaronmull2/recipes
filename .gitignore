@@ -9,3 +9,6 @@ data/users.json
 pdfs/
 .env*
 .dev.vars*
+
+# Claude Code instructions, only for this computer
+CLAUDE.md
